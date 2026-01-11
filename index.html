@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Micrositio – Timeline interactiva</title>
+
+  <!-- Scrollama -->
+  <script src="https://unpkg.com/scrollama"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Intro -->
+  <header class="intro">
+    <h1>Línea de tiempo editorial</h1>
+    <p>Scroll para explorar los años</p>
+  </header>
+
+  <!-- Contenedor principal -->
+  <main class="container">
+
+    <!-- Timeline fija -->
+    <aside class="timeline">
+      <ul>
+        <li class="active">2018</li>
+        <li>2019</li>
+        <li>2020</li>
+        <li>2021</li>
+        <li>2022</li>
+      </ul>
+    </aside>
+
+    <!-- Story (scrolly) -->
+    <section class="story">
+
+  <!-- 2018 -->
+  <article class="step">
+    <h2>2018 · El inicio de las caravanas</h2>
+
+    <p>
+      En octubre de 2018, miles de personas comenzaron a organizarse en caravanas
+      migrantes desde Honduras y El Salvador. El fenómeno visibilizó una migración
+      que hasta entonces ocurría de forma fragmentada.
+    </p>
+
+    <div class="data-block">
+      <strong>
+    <span class="count" data-value="7000">0</span>
+  </strong>
+      personas integraron la primera caravana documentada.
+    </div>
+
+    <figure class="figure">
+      <img src="https://picsum.photos/1200/700?random=1" alt="Caravana migrante">
+      <figcaption>
+        Caravana migrante atravesando Guatemala rumbo a México, 2018.
+      </figcaption>
+    </figure>
+  </article>
+
+  <!-- 2019 -->
+  <article class="step">
+    <h2>2019 · Endurecimiento de políticas migratorias</h2>
+
+    <p>
+      En 2019, México reforzó los controles en su frontera sur y Estados Unidos
+      implementó medidas para restringir el asilo, como el programa “Quédate en
+      México”.
+    </p>
+
+    <div class="data-block">
+      <strong><span class="count" data-value="70">0</span> %</strong>
+      de las solicitudes de asilo fueron rechazadas o suspendidas.
+    </div>
+
+    <figure class="figure">
+      <img src="https://images.unsplash.com/photo-1600298881974-6be191ceeda1?q=80&w=1200" alt="Frontera">
+      <figcaption>
+        Operativos de control migratorio en la frontera sur de México.
+      </figcaption>
+    </figure>
+  </article>
+
+  <!-- 2020 -->
+  <article class="step">
+    <h2>2020 · Pandemia y fronteras cerradas</h2>
+
+    <p>
+      La pandemia de COVID-19 provocó el cierre de fronteras y la suspensión de
+      trámites migratorios. Miles de personas quedaron varadas en países de tránsito.
+    </p>
+
+    <div class="data-block">
+      <strong><span class="count" data-value="40">0</span> %</strong>
+      aumento de personas migrantes varadas en albergues.
+    </div>
+
+    <figure class="figure">
+      <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?q=80&w=1200" alt="Albergue migrante">
+      <figcaption>
+        Albergues improvisados durante los cierres fronterizos por la pandemia.
+      </figcaption>
+    </figure>
+  </article>
+
+  <!-- 2021 -->
+  <article class="step">
+    <h2>2021 · Rutas más peligrosas</h2>
+
+    <p>
+      Con la reapertura gradual, muchas personas optaron por rutas más riesgosas.
+      El Tapón del Darién se convirtió en uno de los principales pasos migratorios
+      del continente.
+    </p>
+
+    <div class="data-block">
+      <strong><span class="count" data-value="133000">0</span></strong>
+      personas cruzaron el Darién en 2021.
+    </div>
+
+    <figure class="figure">
+      <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=1200" alt="Selva">
+      <figcaption>
+        Migrantes atravesando la selva del Darién, una de las rutas más peligrosas.
+      </figcaption>
+    </figure>
+  </article>
+
+  <!-- 2022 -->
+  <article class="step">
+    <h2>2022 · Migración estructural</h2>
+
+    <p>
+      Para 2022, la migración fue reconocida como un fenómeno estructural. La
+      discusión se centró en la necesidad de políticas regionales que atiendan
+      las causas profundas.
+    </p>
+
+    <div class="data-block">
+      <strong><span class="count" data-value="2500000">0</span></strong>
+      personas migrantes centroamericanas viviendo fuera de su país de origen.
+    </div>
+
+    <figure class="figure">
+      <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=1200" alt="Migración">
+      <figcaption>
+        La migración como fenómeno permanente en América Latina.
+      </figcaption>
+    </figure>
+  </article>
+
+</section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

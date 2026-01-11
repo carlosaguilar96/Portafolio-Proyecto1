@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #111;
+}
+
+/* Intro */
+.intro {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f5f5f5;
+  text-align: center;
+}
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+}
+
+/* Timeline */
+.timeline {
+  position: sticky;
+  top: 100px;
+  width: 200px;
+  padding-right: 2rem;
+}
+
+.timeline ul {
+  list-style: none;
+}
+
+.timeline li {
+  opacity: 0.4;
+  margin-bottom: 1rem;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.timeline li.active {
+  opacity: 1;
+  font-weight: bold;
+  transform: translateX(6px);
+}
+
+/* Story */
+.story {
+  flex: 1;
+}
+
+/* Steps */
+.step {
+  min-height: 80vh;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.step h2 {
+  margin-bottom: 1rem;
+}
+
+.figure {
+  margin: 1.5rem 0;
+}
+
+.figure img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.figure figcaption {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+.data-block {
+  background: #f3f3f3;
+  padding: 1rem;
+  border-left: 4px solid #111;
+  margin: 1.5rem 0;
+}
+
+.data-block strong {
+  font-size: 1.5rem;
+  display: block;
+}
+
+.data-block strong {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* Animaciones editoriales */
+.step figure,
+.step .data-block {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Cuando el step está activo */
+.step.is-active figure,
+.step.is-active .data-block {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+
+  .container {
+    flex-direction: column;
+    padding-top: 2rem;
+  }
+
+  /* Timeline horizontal */
+  .timeline {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: white;
+    padding: 1rem 0;
+    z-index: 10;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .timeline ul {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1rem;
+  }
+
+  .timeline li {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.4;
+    transform: none;
+  }
+
+  .timeline li.active {
+    opacity: 1;
+    font-weight: bold;
+  }
+
+  /* Story ocupa todo */
+  .story {
+    width: 100%;
+  }
+
+  /* Steps más cortos */
+  .step {
+    min-height: auto;
+    padding-bottom: 3rem;
+  }
+
+  /* Imágenes menos grandes */
+  .figure img {
+    border-radius: 4px;
+  }
+}
+
+@media (max-width: 768px) {
+  .step figure,
+  .step .data-block {
+    transform: translateY(20px);
+    transition-duration: 0.6s;
+  }
+}
